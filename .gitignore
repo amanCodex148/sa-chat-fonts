@@ -1,0 +1,33 @@
+# Font binaries are intentionally excluded until redistribution rights are verified.
+# Do NOT commit proprietary or unlicensed fonts to a public repository.
+fonts/
+*.otf
+*.ttf
+*.ttc
+*.woff
+*.woff2
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment & credentials (never commit secrets)
+.env
+.env.*
+*.pem
+*.key
+*.token
+credentials.json
