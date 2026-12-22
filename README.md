@@ -63,12 +63,12 @@ been verified and published to GitHub:
 
 **Normal Text Font**
 ```text
-https://github.com/OWNER/sa-chat-fonts/raw/refs/heads/main/fonts/text/SF-Compact-Rounded-Thin.otf
+https://github.com/amanCodex148/sa-chat-fonts/raw/refs/heads/main/fonts/text/SF-Compact-Rounded-Thin.otf
 ```
 
 **Emoji Font**
 ```text
-https://github.com/OWNER/sa-chat-fonts/raw/refs/heads/main/fonts/emoji/iOS18.4.ttf
+https://github.com/amanCodex148/sa-chat-fonts/raw/refs/heads/main/fonts/emoji/iOS18.4.ttf
 ```
 
 ### Recommended Production Strategy: GitHub Release Assets
@@ -77,7 +77,7 @@ For production apps, pin downloads to immutable **GitHub Release** asset URLs
 rather than branch `raw` URLs:
 
 ```text
-https://github.com/OWNER/sa-chat-fonts/releases/download/v<MAJOR>.<MINOR>.<PATCH>/<filename>
+https://github.com/amanCodex148/sa-chat-fonts/releases/download/v<MAJOR>.<MINOR>.<PATCH>/<filename>
 ```
 
 ## Installation & Usage

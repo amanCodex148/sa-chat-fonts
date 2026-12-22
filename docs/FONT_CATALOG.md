@@ -10,12 +10,11 @@
 
 | Font | Type | Filename | Download |
 |---|---|---|---|
-| SF Compact Rounded Thin | Text | `SF-Compact-Rounded-Thin.otf` | *Blocked — see licensing* (`https://github.com/OWNER/sa-chat-fonts/raw/refs/heads/main/fonts/text/SF-Compact-Rounded-Thin.otf`) |
-| SA iOS 18 Emoji | Emoji | `iOS18.4.ttf` | *Blocked — see licensing* (`https://github.com/OWNER/sa-chat-fonts/raw/refs/heads/main/fonts/emoji/iOS18.4.ttf`) |
+| SF Compact Rounded Thin | Text | `SF-Compact-Rounded-Thin.otf` | *Blocked — see licensing* (`https://github.com/amanCodex148/sa-chat-fonts/raw/refs/heads/main/fonts/text/SF-Compact-Rounded-Thin.otf`) |
+| SA iOS 18 Emoji | Emoji | `iOS18.4.ttf` | *Blocked — see licensing* (`https://github.com/amanCodex148/sa-chat-fonts/raw/refs/heads/main/fonts/emoji/iOS18.4.ttf`) |
 
-Replace `OWNER` with the actual GitHub username or organization **only after**
-replacing the assets with legally redistributable fonts or obtaining written
-redistribution authorization.
+These URLs should only be used **after** replacing the assets with legally
+redistributable fonts or obtaining written redistribution authorization.
 
 ## Technical Details & Checksums
 
@@ -56,12 +55,12 @@ Once legally redistributable font assets are published:
 
 - **Branch raw URL (mutable, useful for testing):**
   ```text
-  https://github.com/OWNER/sa-chat-fonts/raw/refs/heads/main/fonts/text/<filename>
-  https://github.com/OWNER/sa-chat-fonts/raw/refs/heads/main/fonts/emoji/<filename>
+  https://github.com/amanCodex148/sa-chat-fonts/raw/refs/heads/main/fonts/text/<filename>
+  https://github.com/amanCodex148/sa-chat-fonts/raw/refs/heads/main/fonts/emoji/<filename>
   ```
 - **GitHub Release asset URL (recommended for production, immutable/version-pinned):**
   ```text
-  https://github.com/OWNER/sa-chat-fonts/releases/download/v1.0.0/<filename>
+  https://github.com/amanCodex148/sa-chat-fonts/releases/download/v1.0.0/<filename>
   ```
 
 Always verify the downloaded binary's SHA-256 digest before storing or loading
